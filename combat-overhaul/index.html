@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GHPC Combat Overhaul: x-ray kill cam, hit cam and new HUD for Gunner, HEAT, PC!</title>
+<meta name="description" content="GHPC Combat Overhaul is a free mod for Gunner, HEAT, PC!: shot cam, x-ray hit cam, death cam, a new HUD, every menu redone and damage that stays on the vehicles.">
+<link rel="canonical" href="https://dami1189.github.io/combat-overhaul/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GHPC Combat Overhaul">
+<meta property="og:description" content="See what your round actually did. Shot cam, x-ray hit cam, death cam and a new HUD for Gunner, HEAT, PC!">
+<meta property="og:url" content="https://dami1189.github.io/combat-overhaul/">
+<meta property="og:image" content="https://dami1189.github.io/img/co_damage.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&amp;family=Barlow:ital,wght@0,400;0,600;1,400&amp;display=swap">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230c0d0e'/%3E%3Crect x='4' y='8' width='24' height='16' fill='none' stroke='%23f2b632' stroke-width='2.5'/%3E%3Cellipse cx='16' cy='16' rx='7' ry='3.5' fill='none' stroke='%23f2b632' stroke-width='2.5'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#0c0d0e">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"GHPC Combat Overhaul","description":"Shot cam, x-ray hit cam, death cam, a new HUD and every menu redone, for Gunner, HEAT, PC!","applicationCategory":"GameApplication","operatingSystem":"Windows","url":"https://dami1189.github.io/combat-overhaul/","downloadUrl":"https://github.com/Dami1189/ghpc-combat-overhaul/releases/latest","image":"https://dami1189.github.io/img/co_damage.jpg","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+</head>
+<body>
+<header class="bar">
+<nav class="wrap">
+  <a class="me" href="/">GHPC mods</a>
+  <a href="/task-force/">Task Force <span>(co-op)</span></a>
+  <a class="here" href="/combat-overhaul/">Combat Overhaul</a>
+  <a href="/phase-line/">Phase Line <span>(mission editor)</span></a>
+</nav>
+<div class="wrap"><div class="ticks"></div></div>
+</header>
+<main>
+<div class="wrap grid head">
+  <div class="t">
+    <h1>GHPC Combat Overhaul</h1>
+    <p class="lead">See what your round actually did. Shot cam, x-ray hit cam, death cam, a new HUD and every menu redone, for <i>Gunner, HEAT, PC!</i></p>
+  </div>
+  <div class="dl">
+    <a class="get" href="https://github.com/Dami1189/ghpc-combat-overhaul/releases/latest">Download latest</a>
+    <p class="note"><code>GHPCCombatOverhaul.dll</code>, free. MelonLoader 0.7.x. <a href="https://github.com/Dami1189/ghpc-combat-overhaul">Full readme on GitHub</a></p>
+  </div>
+</div>
+<figure class="hero"><img src="/img/co_damage.jpg" alt="A knocked-out T-72 with holes in the side, a broken track and flame coming out of a hole" width="1600" height="900"></figure>
+<div class="wrap">
+  <section class="sec grid">
+    <h2>Why</h2>
+    <div class="b">
+      <p>GHPC has the most detailed damage model I've seen in a tank game, and you almost never get to see it. You fire, the target stops, that's it.</p>
+      <p>So I started with an x-ray cam with one rule: nothing in it is made up. The mod records what the game simulated on your shot and replays exactly that. Then I kept adding what I missed while playing.</p>
+      <p>Every part can be switched off on its own. On the first start you pick how you want to play (Arcade, Realistic or Close to vanilla) and a look, and the mod sets itself up.</p>
+    </div>
+  </section>
+
+  <section class="sec grid">
+    <h2>Hit cam</h2>
+    <div class="b">
+      <p>The small x-ray window in the corner after your hits, similar to War Thunder. The round, the plate it hits, every spall fragment, the crew and modules changing colour as the game damages them, fires and the rack cooking off. All of it is the game's own simulation of that shot, recorded and replayed.</p>
+    </div>
+    <figure class="n"><img src="/img/co_hitcam.jpg" alt="The hit cam window: x-ray of a T-80B with the round, the spall and the parts it hit" width="770" height="580" loading="lazy"></figure>
+  </section>
+
+  <section class="sec grid">
+    <h2>Shot cam, death cam</h2>
+    <div class="b">
+      <p>Follow your round from the gun to the target in slow motion, then the camera glides straight into the x-ray of what it did inside, no freeze frame. It stays off until you press <kbd>V</kbd>. Space skips one.</p>
+      <p>When you're knocked out: the round that got you, flown from their gun into your tank, the x-ray of what it did, then the view from behind the gun that fired it. Any key skips it.</p>
+    </div>
+  </section>
+
+  <section class="sec grid">
+    <h2>Combat HUD</h2>
+    <div class="b">
+      <p>Your gun, rounds and reload, your crew as icons, and modules that only show when something breaks. A compass strip and a minimap, both with waypoints. Markers on spotted enemies, friendlies in blue with name and distance. A pen indicator from the game's own armour and an impact cross from the game's own ballistics.</p>
+      <p><kbd>Alt+H</kbd> opens the HUD editor: pick the look, switch parts on and off, move and resize them. You can keep the game's own HUD too.</p>
+    </div>
+    <figure><img src="/img/co_hud.jpg" alt="The Combat HUD in a mission: gun card, vehicle card, compass and minimap" width="1600" height="900" loading="lazy"></figure>
+  </section>
+
+  <section class="sec grid">
+    <h2>Five looks</h2>
+    <div class="b">
+      <p>Frost, Fire control, Field manual, GHPC+ and Frontline. Each one lays out the main menu, Instant Action, the settings, the map, the service record and the end of a mission its own way, down to the scrollbars.</p>
+    </div>
+    <figure><img src="/img/co_looks.gif" alt="The main menu changing through the five looks" width="960" height="540" loading="lazy"></figure>
+    <figure class="n"><img src="/img/co_over.jpg" alt="Mission over in the Field manual look: a message form with a VICTORY stamp, kills, losses and hits" width="850" height="373" loading="lazy"><figcaption>Mission over: the banner with kills, losses and hits.</figcaption></figure>
+  </section>
+
+  <section class="sec grid">
+    <h2>Damage that stays</h2>
+    <div class="b">
+      <p>Real holes, petals and grooves where the rounds went in, holed and torn barrels, tracks that break and fall off, burning engines, flames out of the holes. It's visual and never changes what the game decides. Explosions are scaled to their real charge and reach you at the speed of sound.</p>
+    </div>
+  </section>
+
+  <section class="sec grid">
+    <h2>Armor Lab, Proving Ground</h2>
+    <div class="b">
+      <p>Any vehicle, any round, any range: the vehicle coloured by where that round gets through, from the game's own armour data. Click a spot to fire the round there and watch it.</p>
+    </div>
+    <figure><img src="/img/co_armorlab.jpg" alt="Armor Lab: a T-72M1 coloured by where M833 gets through at 1500 m" width="1600" height="900" loading="lazy"></figure>
+    <div class="b">
+      <p>The Proving Ground is a range from the main menu: targets every 100 m, any vehicle as yours, your own targets, and a shot lab for any round at any angle and range.</p>
+    </div>
+  </section>
+
+  <section class="sec grid">
+    <h2>Hit Log</h2>
+    <div class="b">
+      <p>Press <kbd>F2</kbd> during or after a mission. Every hit of yours and every one on you, replayed in 3D with a free camera. And the whole mission from above on a timeline: everyone's moves, every hit as a line from shooter to target.</p>
+      <h3>Smaller things</h3>
+      <ul>
+        <li>Field repair on K. A broken engine or track won't stop you from fighting on.</li>
+        <li>Service record: missions, kills by kind, longest kill, hit rate, your losses.</li>
+        <li>Instant Action on one page: every mission with the briefing, photos of the vehicles in it and a map of its area.</li>
+        <li>The Arsenal on the Proving Ground and in the Armor Lab: your gun fires any round in the game.</li>
+        <li>English, Polish, German, Russian and Chinese.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec grid">
+    <h2>Keys</h2>
+    <div class="b">
+      <table>
+        <tr><td><kbd>F12</kbd></td><td>Settings</td></tr>
+        <tr><td><kbd>Alt+H</kbd></td><td>HUD editor</td></tr>
+        <tr><td><kbd>H</kbd></td><td>Aiming aids on / off</td></tr>
+        <tr><td><kbd>V</kbd></td><td>Shot cam on / off</td></tr>
+        <tr><td><kbd>F9</kbd></td><td>Hit cam on / off</td></tr>
+        <tr><td><kbd>F10</kbd></td><td>Replay your last hit</td></tr>
+        <tr><td><kbd>F2</kbd></td><td>Hit Log</td></tr>
+        <tr><td><kbd>K</kbd></td><td>Field repair</td></tr>
+        <tr><td><kbd>Insert</kbd></td><td>Armor Lab</td></tr>
+      </table>
+      <p>Rebind any of them in Settings &gt; Keys. In the gunner's and commander's sights the Combat HUD is hidden by default. Hold Alt to see it.</p>
+    </div>
+  </section>
+
+  <section class="sec grid">
+    <h2>Install</h2>
+    <div class="b">
+      <p>Recommended way is <a href="https://github.com/RoyZ-iwnl/GHPC-Mod-Manager">GHPC Mod Manager</a>. By hand:</p>
+      <ol>
+        <li>Install MelonLoader with the <a href="https://github.com/LavaGang/MelonLoader.Installer">MelonLoader installer</a>. Point it at <code>steamapps\common\Gunner HEAT PC\Bin\GHPC.exe</code> if it doesn't find the game.</li>
+        <li>Start the game once and close it.</li>
+        <li>Download <code>GHPCCombatOverhaul.dll</code> from the <a href="https://github.com/Dami1189/ghpc-combat-overhaul/releases/latest">latest release</a> and put it in <code>Bin\Mods</code>.</li>
+        <li>Start the game. <kbd>F12</kbd> opens the settings.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec grid">
+    <h2>Works with</h2>
+    <div class="b">
+      <p><a href="/phase-line/">Phase Line</a> (mission editor) and <a href="/task-force/">Task Force</a> (co-op). They share one look and one What's new page with this mod. Also Fulda Expansion Pack, Pact Increased Lethality and GHPC Mod Manager.</p>
+      <p>Found a bug? <a href="https://github.com/Dami1189/ghpc-combat-overhaul/issues">Open an issue</a> with <code>Bin\MelonLoader\Latest.log</code> attached, or ask on the <a href="https://discord.gg/BW2sgyCht7">GHPC modding Discord</a>.</p>
+    </div>
+  </section>
+</div>
+</main>
+<footer><div class="wrap">
+  <p>Fan-made, closed source, free to download and play. Not made or endorsed by Radian Simulations. <i>Gunner, HEAT, PC!</i> belongs to Radian Simulations.</p>
+  <p><a href="https://github.com/Dami1189">GitHub</a> &nbsp;/&nbsp; <a href="https://discord.gg/BW2sgyCht7">GHPC modding Discord</a></p>
+</div></footer>
+</body>
+</html>
