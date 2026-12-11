@@ -11,12 +11,8 @@ window.LSW_SITE = {
   supportEmail: '[SUPPORT_EMAIL]',               // PLACEHOLDER: public support and security contact (the /support/ page has its own hidden-address button)
   repoUrl: 'https://github.com/[OWNER]/[REPO]',  // PLACEHOLDER
   downloadPluginUrl: 'https://github.com/[OWNER]/[REPO]/releases/latest',   // PLACEHOLDER: com.lswitch.login-switcher.streamDeckPlugin asset URL
-  downloadSetupUrl: 'https://github.com/[OWNER]/[REPO]/releases/latest',    // PLACEHOLDER: LoginSwitcher-<version>-setup.exe asset URL
-  downloadPortableUrl: 'https://github.com/[OWNER]/[REPO]/releases/latest', // PLACEHOLDER: LoginSwitcher-<version>-portable.exe asset URL
   marketplaceFreeUrl: '[MARKETPLACE_FREE_URL]',  // PLACEHOLDER: Elgato Marketplace page of the free plugin
   marketplaceProUrl: '[MARKETPLACE_PRO_URL]',    // PLACEHOLDER: Elgato Marketplace page of the Pro plugin
-  trayProUrl: '[TRAY_PRO_STORE_URL]',            // PLACEHOLDER: where the tray app Pro license key is sold
-  paymentProvider: '[PAYMENT PROVIDER / MERCHANT OF RECORD]', // PLACEHOLDER: who sells the tray app license key; privacy policy
   releaseDate: '[RELEASE DATE]',                 // PLACEHOLDER: date of release 0.1.0 (changelog)
   privacyDate: '[DATE]'                          // PLACEHOLDER: effective date of the privacy policy
 };

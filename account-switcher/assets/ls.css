@@ -41,3 +41,25 @@ code{background:#0f1630;border-radius:5px;padding:1px 6px;font-size:.9em;overflo
   main{padding-top:24px}header{position:static}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* screenshots slideshow (script: ../hub.js), all slides 16:9 */
+.show{margin:8px 0 14px}
+.show .view{border:1px solid var(--line);border-radius:14px;background:#000;overflow:hidden}
+.show .track{list-style:none;margin:0;padding:0;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.show .track::-webkit-scrollbar{display:none}
+.show .slide{position:relative;flex:0 0 100%;min-width:0;scroll-snap-align:start;display:flex;flex-direction:column;margin:0}
+.show .shot{aspect-ratio:16/9;background:#0b1020}
+.show .shot img{width:100%;height:100%;aspect-ratio:16/9;object-fit:cover;border:0;border-radius:0}
+.show .cap{flex:1;margin:0;padding:10px 14px;background:var(--card);border-top:1px solid var(--line);color:var(--mut);font-size:.95rem}
+.show .ctl{display:flex;align-items:center;gap:10px;margin-top:10px}
+.show .ctl button{font:inherit;color:inherit;background:transparent;border:1px solid var(--line);border-radius:10px;cursor:pointer;min-height:36px;padding:0 12px}
+.show .ctl button:hover{border-color:var(--acc);color:var(--acc)}
+.show .ctl .prev,.show .ctl .next{width:40px;padding:0;display:grid;place-items:center}
+.show .ctl svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.show .ctl .play{margin-left:auto;font-weight:600}
+.show .dots{list-style:none;margin:0;padding:0;display:flex;flex:1;justify-content:center;flex-wrap:wrap;gap:2px}
+.show .dots button{width:24px;height:24px;min-height:24px;padding:0;border:0;display:grid;place-items:center}
+.show .dots button::before{content:"";width:10px;height:10px;border-radius:50%;border:1.5px solid var(--mut)}
+.show .dots button[aria-current="true"]::before{background:var(--acc);border-color:var(--acc)}
+.show a:focus-visible,.show button:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.show .track{scroll-behavior:auto}}
+@media(max-width:520px){.show .ctl{gap:6px}.show .dots button{width:18px}.show .ctl .play{padding:0 9px}}
