@@ -134,3 +134,22 @@ footer p { margin: 0 0 6px; max-width: 60em; }
   .bar a.me { width: 100%; }
   .bar a span { display: none; }
 }
+
+/* hub + cross-site link in the mod nav */
+.bar a.hubl { color: var(--dim); }
+.hub-head { padding-top: 58px; padding-bottom: 30px; }
+.hub-head .t { grid-column: 1 / 10; }
+.tiles { padding-bottom: 54px; }
+.tile { grid-column: span 6; border-top: 1px solid var(--line); padding: 28px 0 8px; display: flex; flex-direction: column; }
+.tile h2 { font: 600 2.2rem/1 var(--cond); text-transform: uppercase; margin: 0; }
+.tile .what { font: 500 1.05rem/1.3 var(--cond); letter-spacing: .08em; text-transform: uppercase; color: var(--dim); margin: 6px 0 16px; }
+.tile ul { list-style: none; padding: 0; margin: 0 0 1em; border-bottom: 1px solid var(--line); }
+.tile li { border-top: 1px solid var(--line); padding: 14px 0; }
+.tile li a.name { font: 600 1.5rem/1.1 var(--cond); letter-spacing: .02em; text-transform: uppercase; text-decoration: none; }
+.tile li p { margin: 4px 0 0; color: var(--dim); font-size: .95rem; line-height: 1.45; }
+.tile li .tag { display: inline-block; margin-top: 8px; padding: 2px 9px; border: 1px solid var(--amber); color: var(--amber); font: 600 .85rem/1.4 var(--cond); letter-spacing: .08em; text-transform: uppercase; }
+.tile .lede { margin: 0 0 14px; }
+.tile .pic img { width: 100%; border: 1px solid var(--line); margin-bottom: 18px; }
+.tile .go { margin: auto 0 0; padding-top: 12px; }
+footer nav { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 0 0 10px; }
+@media (max-width: 880px) { .hub-head { padding-top: 36px; } .tile { padding-top: 22px; } }

@@ -1,8 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://dami1189.github.io/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://dami1189.github.io/task-force/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://dami1189.github.io/combat-overhaul/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://dami1189.github.io/phase-line/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://dami1189.github.io/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://dami1189.github.io/multibutton/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://dami1189.github.io/login-switcher/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://dami1189.github.io/login-switcher/privacy.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://dami1189.github.io/login-switcher/changelog.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://dami1189.github.io/ghpc/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://dami1189.github.io/ghpc/task-force/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://dami1189.github.io/ghpc/combat-overhaul/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://dami1189.github.io/ghpc/phase-line/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://dami1189.github.io/support/</loc><lastmod>2026-12-11</lastmod></url>
 </urlset>
