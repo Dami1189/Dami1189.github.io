@@ -4,13 +4,14 @@
   'use strict';
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var DELAY = 6500;
+  var PL = function () { return document.documentElement.lang === 'pl'; };
   document.querySelectorAll('.show').forEach(function (root, k) {
     var track = root.querySelector('.track'), slides = [].slice.call(track.children), n = slides.length;
     var dotsEl = root.querySelector('.dots'), play = root.querySelector('.play');
     var cur = 0, timer = null, userPaused = reduce, hover = false, focus = false;
     var dots = slides.map(function (s, i) {
       var li = document.createElement('li'), b = document.createElement('button');
-      b.type = 'button'; b.setAttribute('aria-label', 'Go to slide ' + (i + 1) + ' of ' + n);
+      b.type = 'button'; b.setAttribute('aria-label', (PL() ? 'Przejdź do slajdu ' : 'Go to slide ') + (i + 1) + (PL() ? ' z ' : ' of ') + n); b.setAttribute('data-i', i);
       b.addEventListener('click', function () { go(i, true); });
       li.appendChild(b); dotsEl.appendChild(li); return b;
     });
@@ -32,7 +33,13 @@
     function tick() { go(cur + 1); }
     function stop() { if (timer) { clearInterval(timer); timer = null; } }
     function restart() { stop(); if (!userPaused && !hover && !focus && !document.hidden) timer = setInterval(tick, DELAY); }
-    function label() { play.textContent = userPaused ? 'Play' : 'Pause'; play.setAttribute('aria-pressed', userPaused ? 'true' : 'false'); play.setAttribute('aria-label', userPaused ? 'Start the slideshow' : 'Pause the slideshow'); }
+    function label() {
+      var pl = PL();
+      play.textContent = userPaused ? (pl ? 'Odtwórz' : 'Play') : (pl ? 'Pauza' : 'Pause'); play.setAttribute('aria-pressed', userPaused ? 'true' : 'false');
+      play.setAttribute('aria-label', userPaused ? (pl ? 'Uruchom pokaz slajdów' : 'Start the slideshow') : (pl ? 'Zatrzymaj pokaz slajdów' : 'Pause the slideshow'));
+      dots.forEach(function (b, i) { b.setAttribute('aria-label', (pl ? 'Przejdź do slajdu ' : 'Go to slide ') + (i + 1) + (pl ? ' z ' : ' of ') + n); });
+    }
+    var prevOnLang = window.onLang; window.onLang = function (x) { if (prevOnLang) prevOnLang(x); label(); };
     root.querySelector('.prev').addEventListener('click', function () { go(cur - 1, true); });
     root.querySelector('.next').addEventListener('click', function () { go(cur + 1, true); });
     play.addEventListener('click', function () { userPaused = !userPaused; label(); restart(); });
