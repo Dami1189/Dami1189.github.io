@@ -36,3 +36,11 @@ ul{padding-left:1.2em}li{margin:.3em 0}
 @media(max-width:720px){.pp.on{grid-template-columns:1fr}}
 .vid{width:100%;border-radius:18px;border:1px solid var(--line);margin:22px 0;box-shadow:0 20px 60px rgba(0,0,0,.45);display:block}.vid img{width:100%}
 .tw{overflow-x:auto}.ft{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}.ft th,.ft td{padding:9px 14px;border-bottom:1px solid var(--line);text-align:left}.ft thead th{background:#1b2440}.ft td.y,.ft td.n,.ft thead th:not(:first-child){text-align:center;white-space:nowrap}.ft td.y{color:#4ade80}.ft td.n{color:#5b6680}.ft tr.grp th{background:#0f1630;color:var(--blue);font-size:.9rem;text-transform:uppercase;letter-spacing:.04em}.ft td:first-child{width:62%}
+
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.ft td.n{color:#9aa6c0}.ft th.fn{font-weight:400;text-align:left}.price{font-size:1.8rem;font-weight:800;margin:.2em 0}.price small{font-size:.9rem;font-weight:400;color:var(--mut)}.card.pro{border-color:var(--acc)}.small{font-size:.85rem}.req li{margin:.5em 0;color:var(--mut)}
+.vp{position:relative;margin:-60px 14px 28px auto;display:block;width:40px;height:32px;border-radius:8px;border:1px solid var(--line);background:rgba(11,16,32,.8);color:var(--text);cursor:pointer;font-size:.8rem}
+nav{display:flex;flex-wrap:wrap}.bar{row-gap:4px}
+@media(max-width:640px){.ft thead{display:none}.ft,.ft tbody,.ft tr,.ft th,.ft td{display:block;width:100%}.ft tr{border-bottom:1px solid var(--line);padding:8px 0}.ft tr.grp{padding:0}.ft td{display:flex;justify-content:space-between;border:0;padding:3px 14px;text-align:right}.ft td::before{content:attr(data-label);color:var(--mut);margin-right:12px}.ft th.fn{padding:6px 14px 2px;border:0;font-weight:600}.ft tr.grp th{padding:8px 14px}.ft td:first-child{width:100%}.pp.on{grid-template-columns:1fr}h1{font-size:2rem}}
+.card p.price{font-size:1.9rem;font-weight:800;color:var(--text);margin:.2em 0}.card p.price small{font-size:.9rem;font-weight:400;color:var(--mut)}
+@media(max-width:640px){header{position:static}.bar{padding:10px 16px}}
