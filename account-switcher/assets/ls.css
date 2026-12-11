@@ -31,7 +31,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 details .a{padding-top:6px;color:var(--mut)}details .a p{margin:.5em 0}
 code{background:#0f1630;border-radius:5px;padding:1px 6px;font-size:.9em;overflow-wrap:anywhere}
 [hidden]{display:none!important}
-.dl{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:stretch}
+.dl{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:stretch}
 .dl .card{display:flex;flex-direction:column;min-width:0;margin:0}
 .dl .card h3{margin:0 0 .5em}
 .dl .card p{margin:0 0 .8em}
