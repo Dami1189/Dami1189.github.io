@@ -30,10 +30,19 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .ft td:first-child{width:56%}
 details .a{padding-top:6px;color:var(--mut)}details .a p{margin:.5em 0}
 code{background:#0f1630;border-radius:5px;padding:1px 6px;font-size:.9em;overflow-wrap:anywhere}
-.dl .card p{margin:.4em 0 .8em}
+[hidden]{display:none!important}
+.dl{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:stretch}
+.dl .card{display:flex;flex-direction:column;min-width:0;margin:0}
+.dl .card h3{margin:0 0 .5em}
+.dl .card p{margin:0 0 .8em}
+.dl .card .desc{color:var(--mut)}
+.dl .card .fn{font:.78rem/1.4 ui-monospace,Consolas,monospace;color:var(--mut);overflow-wrap:anywhere;word-break:break-all}
+.dl .card .act{margin:auto 0 0;padding-top:6px}
+.soon{display:inline-block;font-size:.85rem;font-weight:600;color:var(--mut);border:1px solid var(--line);background:rgba(255,255,255,.04);border-radius:999px;padding:6px 14px}
+@media(max-width:900px){.dl{grid-template-columns:1fr}}
 .doc h1{margin-top:0}.doc h2{font-size:1.3rem}.doc h3{font-size:1.05rem;color:var(--blue);margin:1.4em 0 .3em}
 .tag{font-size:.75rem;font-weight:600;color:var(--acc);border:1px solid var(--acc);border-radius:999px;padding:2px 10px;vertical-align:middle}
-.ph{outline:2px dashed #f0a35e;outline-offset:2px;background:rgba(240,163,94,.12);border-radius:4px}
+.ph{}
 .draft-note{padding:10px 14px;margin:0 0 20px}
 @media(max-width:720px){
   .bar{gap:4px}nav{display:flex;flex-wrap:wrap;width:100%;order:3}nav a{padding:5px 8px;font-size:.92rem}

@@ -3,18 +3,22 @@
   'use strict';
   var cfg = window.LSW_SITE || {};
   var isPh = function (v) { return typeof v !== 'string' || v.indexOf('[') !== -1; };
+  var lang = function (el) { var l = el.closest('[lang]'); return l && l.getAttribute('lang') === 'pl' ? 'pl' : 'en'; };
+  var FB = { privacyDate: { en: 'the date of release', pl: 'dniu wydania' }, releaseDate: { en: 'at release', pl: 'w dniu wydania' } };
   document.querySelectorAll('[data-site]').forEach(function (el) {
-    var v = cfg[el.getAttribute('data-site')];
-    if (typeof v === 'string') { el.textContent = v; if (isPh(v)) el.classList.add('ph'); }
+    var k = el.getAttribute('data-site'), v = cfg[k];
+    if (typeof v !== 'string') return;
+    if (isPh(v)) { if (FB[k]) el.textContent = FB[k][lang(el)]; return; }
+    el.textContent = v;
   });
   document.querySelectorAll('[data-href]').forEach(function (el) {
-    var k = el.getAttribute('data-href'), v = cfg[k];
-    if (isPh(v)) { el.setAttribute('href', '#download'); el.classList.add('ph'); el.setAttribute('title', 'Placeholder link: set ' + k + ' in assets/config.js'); }
-    else { el.setAttribute('href', v); }
+    var v = cfg[el.getAttribute('data-href')], soon = el.parentNode.querySelector('.soon');
+    if (isPh(v)) { el.hidden = true; if (soon) soon.hidden = false; }
+    else { el.setAttribute('href', v); el.hidden = false; if (soon) soon.hidden = true; }
   });
   document.querySelectorAll('[data-mail]').forEach(function (el) {
     var v = cfg.supportEmail;
-    if (isPh(v)) { el.textContent = v || '[SUPPORT_EMAIL]'; el.classList.add('ph'); el.removeAttribute('href'); return; }
+    if (isPh(v)) { el.setAttribute('href', '../support/?product=account-switcher'); el.textContent = lang(el) === 'pl' ? 'strona pomocy' : 'the support page'; return; }
     el.setAttribute('href', 'mailto:' + v); el.textContent = v;
   });
   document.querySelectorAll('[data-year]').forEach(function (el) { el.textContent = String(new Date().getFullYear()); });
