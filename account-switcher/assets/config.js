@@ -14,6 +14,6 @@ window.LSW_SITE = {
   downloadPluginUrl: 'https://github.com/[OWNER]/[REPO]/releases/latest',   // PLACEHOLDER: com.dami1189.accountswitcher.streamDeckPlugin asset URL
   marketplaceFreeUrl: '[MARKETPLACE_FREE_URL]',  // PLACEHOLDER: Elgato Marketplace page of the free plugin
   marketplaceProUrl: '[MARKETPLACE_PRO_URL]',    // PLACEHOLDER: Elgato Marketplace page of the Pro plugin
-  releaseDate: '[RELEASE DATE]',                 // PLACEHOLDER: date of release 0.1.0 (changelog)
-  privacyDate: '[DATE]'                          // PLACEHOLDER: effective date of the privacy policy
+  releaseDate: '2026-12-11',                     // date of release 0.1.0 (changelog)
+  privacyDate: '2026-12-11'                      // effective date of the privacy policy
 };
