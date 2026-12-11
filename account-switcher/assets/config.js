@@ -4,7 +4,7 @@
  * Read by assets/ls.js: data-site="key" (text), data-href="key" (link), data-mail (mailto of supportEmail).
  */
 window.LSW_SITE = {
-  version: '0.1.0',
+  version: '1.0.0',
   publisher: 'Dami1189',                         // shown in the footer and privacy policy; replace with a legal name if needed
   priceShort: 'US$4.99',                         // PROVISIONAL, shown in the Pro card title
   priceEn: 'US$4.99, one-time. No subscription.', // PROVISIONAL (owner decides). Keep equal to the Elgato Marketplace price.
