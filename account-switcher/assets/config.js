@@ -1,5 +1,5 @@
 /*
- * The ONE place for values the owner must fill in before publishing the Login Switcher pages.
+ * The ONE place for values the owner must fill in before publishing the Account Switcher pages.
  * Any value that still contains "[" is a PLACEHOLDER and is shown with a dashed outline on the page
  * (links fall back to #download). Fill them in and reload; nothing else needs to change.
  * Read by assets/ls.js: data-site="key" (text), data-href="key" (link), data-mail (mailto of supportEmail).

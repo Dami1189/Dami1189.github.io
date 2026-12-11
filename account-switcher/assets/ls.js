@@ -1,4 +1,4 @@
-/* Login Switcher page: fills owner values from config.js, demo video pause control. No network, no tracking. */
+/* Account Switcher page: fills owner values from config.js, demo video pause control. No network, no tracking. */
 (function () {
   'use strict';
   var cfg = window.LSW_SITE || {};

@@ -1,4 +1,4 @@
-/* Login Switcher extras on top of ../../multibutton/assets/site.css (same look as Multi-Button). */
+/* Account Switcher extras on top of ../../multibutton/assets/site.css (same look as Multi-Button). */
 .skip{position:absolute;left:-999px;top:8px;background:var(--acc);color:#0b1020;padding:8px 14px;border-radius:8px;z-index:20;font-weight:700}
 .skip:focus{left:8px;text-decoration:none}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
