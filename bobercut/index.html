@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>BoberCut for Premiere Pro — Tactile UXP Console for Stream Deck+</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="./">
+        <svg width="24" height="24" viewBox="0 0 56 56" fill="none">
+          <rect width="56" height="56" rx="12" fill="#151923" stroke="#2B3345" stroke-width="2"/>
+          <path d="M13 13 H43 L45 23 H31 V17 H25 V23 H11 Z" fill="#F8FAFC"/>
+          <rect x="8" y="26" width="40" height="4" rx="2" fill="#F59E0B"/>
+          <path d="M13 33 H26 V44 H17 L13 39 Z" fill="#CBD5E1"/>
+          <path d="M30 33 H43 V39 L39 44 H30 Z" fill="#CBD5E1"/>
+        </svg>
+        <span>BoberCut</span>
+        <span class="brand-tag">PREMIERE UXP</span>
+      </a>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="demo/">Interactive Demo</a>
+        <a href="install/">Install Bridge</a>
+        <a href="#pricing">Lite vs Pro</a>
+        <a href="support/">Support</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">Built for Elgato Stream Deck+ &middot; Adobe Premiere Pro 2026 &amp; 2027</div>
+        <h1>Tactile Premiere Pro Control. Zero Hotkey Hacks.</h1>
+        <p class="lead">
+          BoberCut talks directly to Adobe Premiere Pro's native UXP engine over local WebSocket.
+          Adjust Exposure, White Balance, Audio, Motion Keyframes, Trim, and Effects with real-time
+          LCD feedback &mdash; no matter which Premiere panel has focus.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="demo/">Launch Interactive Demo</a>
+          <a class="btn btn-cyan" href="install/">Download Bridge (.ccx)</a>
+          <a class="btn" href="#pricing">Compare Lite &amp; Pro</a>
+        </div>
+        <div class="spec-strip">
+          <span><b>UXP Native</b> Direct API</span>
+          <span><b>Color 2027</b> + Lumetri</span>
+          <span><b>Press-and-Turn</b> Dual Dials</span>
+          <span><b>Windows 10/11</b> Stream Deck 6.5+</span>
+        </div>
+      </div>
+
+      <div class="hw-frame" aria-label="Stream Deck+ Console Preview">
+        <div class="hw-header">
+          <span>BOBERCUT PRO &middot; 02 COLOR MODE</span>
+          <span class="status-pill">UXP ONLINE &middot; WS</span>
+        </div>
+        <div class="mini-keys">
+          <div class="mini-key" style="--k-accent:#F59E0B">
+            <div class="k-title">02 COLOR</div>
+            <div class="k-sub">BASIC LIGHT</div>
+          </div>
+          <div class="mini-key" style="--k-accent:#38BDF8">
+            <div class="k-title">CUT</div>
+            <div class="k-sub">PLAYHEAD</div>
+          </div>
+          <div class="mini-key" style="--k-accent:#22C55E">
+            <div class="k-title">BYPASS</div>
+            <div class="k-sub">COLOR ON</div>
+          </div>
+          <div class="mini-key" style="--k-accent:#EF4444">
+            <div class="k-title">RESET</div>
+            <div class="k-sub">ALL COLOR</div>
+          </div>
+          <div class="mini-key" style="--k-accent:#A855F7">
+            <div class="k-title">SUB-BANK</div>
+            <div class="k-sub">1 / 4</div>
+          </div>
+          <div class="mini-key" style="--k-accent:#F59E0B">
+            <div class="k-title">COPY LOOK</div>
+            <div class="k-sub">16 PARAMS</div>
+          </div>
+          <div class="mini-key" style="--k-accent:#F59E0B">
+            <div class="k-title">PASTE</div>
+            <div class="k-sub">MULTI-CLIP</div>
+          </div>
+          <div class="mini-key" style="--k-accent:#38BDF8">
+            <div class="k-title">TARGET</div>
+            <div class="k-sub">V1 &middot; A004</div>
+          </div>
+        </div>
+        <div class="mini-strip">
+          <div class="mini-lcd">
+            <div class="l-top">EXPOSURE</div>
+            <div class="l-val" style="color:#F59E0B">+0.45</div>
+            <div class="mini-bar"><span style="width:55%"></span></div>
+          </div>
+          <div class="mini-lcd">
+            <div class="l-top">CONTRAST</div>
+            <div class="l-val">+18</div>
+            <div class="mini-bar"><span style="width:62%"></span></div>
+          </div>
+          <div class="mini-lcd">
+            <div class="l-top">TEMP</div>
+            <div class="l-val">+6.5</div>
+            <div class="mini-bar"><span style="width:58%;background:#38BDF8"></span></div>
+          </div>
+          <div class="mini-lcd">
+            <div class="l-top">TIMECODE</div>
+            <div class="l-val" style="color:#38BDF8;font-size:12px">00:04:12:08</div>
+            <div class="mini-bar"><span style="width:72%;background:#38BDF8"></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section id="features" class="section">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Architecture &amp; Capabilities</div>
+        <h2>Engineered Like Broadcast Hardware</h2>
+        <p>Every button and encoder is backed by real Premiere Pro state, live LCD readouts, and multi-clip UXP transactions.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-num">01 / DIRECT UXP</div>
+          <h3>Focus-Independent Control</h3>
+          <p>Grade a clip on V1 while browsing bins or tweaking Effect Controls. BoberCut targets selected clips, playhead clips, or a pinned track directly via Premiere UXP API.</p>
+        </div>
+        <div class="card">
+          <div class="card-num">02 / COLOR 2027 + LUMETRI</div>
+          <h3>Dual Color Engine Ready</h3>
+          <p>Full 16-parameter tactile grading for both Premiere Pro 2027 Color Mode and classic Lumetri Color, with auto-apply on first turn, instant bypass, and Look Copy/Paste.</p>
+        </div>
+        <div class="card">
+          <div class="card-num">03 / PRESS-AND-TURN</div>
+          <h3>Double Your Rotary Dials</h3>
+          <p>Hold any encoder and turn to control a paired secondary parameter (Exposure &rarr; Contrast, Temp &rarr; Tint, Position X &rarr; Y, Trim Head &rarr; Tail) without changing pages.</p>
+        </div>
+        <div class="card">
+          <div class="card-num">04 / TACTILE EDIT &amp; TRIM</div>
+          <h3>Jog, Cut, Ripple &amp; Roll</h3>
+          <p>Frame-accurate rotary Timecode Jog, non-desyncing Cut at Playhead, Normal or Ripple Trim Head/Tail, Rolling Edit cut sliding, Delete Gap, and 8-color Markers.</p>
+        </div>
+        <div class="card">
+          <div class="card-num">05 / AUDIO &amp; MOTION</div>
+          <h3>Mixer + Multi-Clip Keyframes</h3>
+          <p>Adjust Track/Clip Volume (dB), Pan, Clip Gain, Smart Solo, and Mute. Control Position, Scale, Rotation, Opacity, and Crop across all selected clips with keyframe navigation.</p>
+        </div>
+        <div class="card">
+          <div class="card-num">06 / UNIVERSAL FX</div>
+          <h3>Any Effect, Any Parameter</h3>
+          <p>Step through every effect on a clip, toggle individual or global bypass, drop favorite effects, copy/paste clip attributes, and bind any numeric effect parameter to dials.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" class="section">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Two Clean Editions on Elgato Marketplace</div>
+        <h2>Start Free with Lite. Go Full Console with Pro.</h2>
+        <p>No subscriptions, no external license servers, no locked-out paywalls. Distributed natively through Elgato Marketplace.</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>BoberCut Lite (Free)</th>
+              <th>BoberCut Pro ($29.99 Launch / $39.99)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Direct Premiere Pro UXP Bridge (<code>.ccx</code>)</td>
+              <td class="tag-yes">Included</td>
+              <td class="tag-yes">Included</td>
+            </tr>
+            <tr>
+              <td>Live Timecode Readout &amp; Frame-Accurate Rotary Jog</td>
+              <td class="tag-yes">Included</td>
+              <td class="tag-yes">Included</td>
+            </tr>
+            <tr>
+              <td>Core Edit Buttons (Cut, Ripple, Play, Undo/Redo, In/Out, Zoom)</td>
+              <td class="tag-yes">Included</td>
+              <td class="tag-yes">Included</td>
+            </tr>
+            <tr>
+              <td>Color Grading (Lumetri + Premiere 2027 Color Mode)</td>
+              <td>Basic Light (4 params)</td>
+              <td class="tag-pro">All 16 Params + Look Copy/Paste</td>
+            </tr>
+            <tr>
+              <td>8-Color Sequence Markers</td>
+              <td class="tag-yes">Included</td>
+              <td class="tag-yes">Included</td>
+            </tr>
+            <tr>
+              <td>5-Mode Dynamic Console (01 EDIT &rarr; 05 EFFECTS)</td>
+              <td class="tag-no">&mdash;</td>
+              <td class="tag-pro">Full Console + Auto Workspace Sync</td>
+            </tr>
+            <tr>
+              <td>Press-and-Turn Secondary Dial Layer</td>
+              <td>Color Basic</td>
+              <td class="tag-pro">All Modes &amp; Custom Pairings</td>
+            </tr>
+            <tr>
+              <td>Trim Head/Tail (Normal + Ripple) &amp; Rolling Edit Dials</td>
+              <td class="tag-no">&mdash;</td>
+              <td class="tag-pro">Included</td>
+            </tr>
+            <tr>
+              <td>Audio Mixer (Volume dB, Pan, Clip Gain, Mute, Smart Solo, KF)</td>
+              <td class="tag-no">&mdash;</td>
+              <td class="tag-pro">Included</td>
+            </tr>
+            <tr>
+              <td>Multi-Clip Motion, Opacity, Crop &amp; Keyframes</td>
+              <td class="tag-no">&mdash;</td>
+              <td class="tag-pro">Included</td>
+            </tr>
+            <tr>
+              <td>Universal Effects Controller + Copy/Paste Attributes</td>
+              <td class="tag-no">&mdash;</td>
+              <td class="tag-pro">Included</td>
+            </tr>
+            <tr>
+              <td>6 Ready-to-Use Stream Deck+ Profiles (Console, Edit, Color, Audio, Motion, FX)</td>
+              <td>1 Lite Starter Profile</td>
+              <td class="tag-pro">All 6 Pro Profiles Included</td>
+            </tr>
+            <tr>
+              <td>Custom Bank Editor &amp; Custom Keyboard Shortcuts</td>
+              <td class="tag-no">&mdash;</td>
+              <td class="tag-pro">Included</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="cta-row" style="margin-top:22px;">
+        <a class="btn btn-primary" href="demo/">Try Pro Console in Browser Demo</a>
+        <a class="btn" href="install/">Install Companion Bridge (.ccx)</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>BoberCut by <b>Bober Studio</b> &middot; Independent plugin for Elgato Stream Deck &amp; Adobe Premiere Pro.</span>
+      <div class="nav-links">
+        <a href="demo/">Demo</a>
+        <a href="install/">Install Bridge</a>
+        <a href="support/">Support</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

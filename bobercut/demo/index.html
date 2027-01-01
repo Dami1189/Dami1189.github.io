@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Interactive Demo — BoberCut for Premiere Pro</title>
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="stylesheet" href="demo.css" />
+</head>
+<body>
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="../">
+        <svg width="24" height="24" viewBox="0 0 56 56" fill="none">
+          <rect width="56" height="56" rx="12" fill="#151923" stroke="#2B3345" stroke-width="2"/>
+          <path d="M13 13 H43 L45 23 H31 V17 H25 V23 H11 Z" fill="#F8FAFC"/>
+          <rect x="8" y="26" width="40" height="4" rx="2" fill="#F59E0B"/>
+          <path d="M13 33 H26 V44 H17 L13 39 Z" fill="#CBD5E1"/>
+          <path d="M30 33 H43 V39 L39 44 H30 Z" fill="#CBD5E1"/>
+        </svg>
+        <span>BoberCut</span>
+        <span class="brand-tag">LIVE SIMULATOR</span>
+      </a>
+      <div class="nav-links">
+        <a href="../">Overview</a>
+        <a href="./" class="active">Interactive Demo</a>
+        <a href="../install/">Install Bridge</a>
+        <a href="../support/">Support</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="demo-shell">
+    <div class="container">
+      <div class="demo-topbar">
+        <div>
+          <h1 style="font-size:24px;margin:0 0 4px;">Interactive Stream Deck+ &amp; Premiere Pro 2027 Simulator</h1>
+          <p class="demo-hint">Click LCD keys, scroll or drag the 4 rotary dials, click a dial to reset, or hold <code>Shift</code> while turning for <b>Press-and-Turn</b>.</p>
+        </div>
+        <div class="demo-controls">
+          <button type="button" id="btnShiftHold" class="btn btn-sm">Hold Shift: OFF</button>
+          <button type="button" id="btnResetDemo" class="btn btn-sm">Reset Sequence</button>
+          <a class="btn btn-primary btn-sm" href="../install/">Install Real Bridge</a>
+        </div>
+      </div>
+
+      <div class="workspace-grid">
+        <!-- Left: Simulated Premiere Pro 2027 -->
+        <section class="ppro-window">
+          <div class="ppro-bar">
+            <div class="ppro-tabs">
+              <span class="ppro-tab active">Program: Main_Cut_24fps</span>
+              <span class="ppro-tab" id="pproEngineTab">Color 2027 Active</span>
+            </div>
+            <div class="ppro-tc" id="pproTimecode">00:00:04:12</div>
+          </div>
+
+          <div class="monitor-area">
+            <div class="monitor-stage">
+              <canvas id="monitorCanvas" width="640" height="360"></canvas>
+              <div class="safe-guides hidden" id="safeGuides">
+                <div class="guide-outer"></div>
+                <div class="guide-inner"></div>
+              </div>
+              <div class="monitor-hud">
+                <span id="hudClip">V1 &middot; A001_HERO_4K.MXF</span>
+                <span id="hudGrade">EXP +0.00 | CON 0 | SAT 100</span>
+              </div>
+            </div>
+
+            <div class="vu-panel">
+              <div class="vu-label" id="vuTrackLabel">A1</div>
+              <div class="vu-meters">
+                <div class="vu-bar"><div class="vu-fill" id="vuFillL"></div></div>
+                <div class="vu-bar"><div class="vu-fill" id="vuFillR"></div></div>
+              </div>
+              <div class="vu-db" id="vuDbLabel">0.0 dB</div>
+              <div class="vu-flags">
+                <span class="vu-flag" id="flagMute">M</span>
+                <span class="vu-flag" id="flagSolo">S</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Simulated Timeline -->
+          <div class="timeline-box">
+            <div class="tl-ruler" id="tlRuler">
+              <span class="tl-ruler-label">TIMELINE &middot; 24 FPS</span>
+              <div class="tl-markers" id="tlMarkers"></div>
+            </div>
+            <div class="tl-tracks" id="tlTracks">
+              <div class="tl-track">
+                <div class="tl-head">V1</div>
+                <div class="tl-lane" id="laneV1"></div>
+              </div>
+              <div class="tl-track">
+                <div class="tl-head">A1</div>
+                <div class="tl-lane" id="laneA1"></div>
+              </div>
+              <div class="tl-playhead" id="tlPlayhead"></div>
+            </div>
+          </div>
+
+          <div class="uxp-log">
+            <span class="uxp-badge">UXP WS</span>
+            <code id="uxpFeed">{"type":"state","bridgeVersion":"1.0.0","colorEngine":"color2027","connected":true}</code>
+          </div>
+        </section>
+
+        <!-- Right: Simulated Elgato Stream Deck+ -->
+        <section class="sd-chassis">
+          <div class="sd-top">
+            <span class="sd-brand">ELGATO STREAM DECK+ &middot; BOBERCUT PRO</span>
+            <span class="sd-mode-pill" id="sdModePill">01 EDIT</span>
+          </div>
+
+          <!-- Mode quick strip -->
+          <div class="mode-pills" id="modeQuickBar"></div>
+
+          <!-- 8 LCD Keys -->
+          <div class="sd-keys" id="sdKeys"></div>
+
+          <!-- Touch Strip (4 LCD Zones) -->
+          <div class="sd-strip" id="sdStrip"></div>
+
+          <!-- 4 Physical Rotary Encoders -->
+          <div class="sd-dials" id="sdDials"></div>
+
+          <div class="sd-foot">
+            <span>Tip: Scroll wheel or click-drag left/right on any knob. Click knob center to reset. Hold <b>Shift</b> for Press-and-Turn.</span>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <script src="demo.js"></script>
+</body>
+</html>

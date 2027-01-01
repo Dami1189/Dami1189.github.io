@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /account-switcher/
+Disallow: /bobercut/
 
 Sitemap: https://dami1189.github.io/sitemap.xml

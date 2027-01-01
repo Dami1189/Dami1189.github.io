@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Install BoberCut Bridge — Adobe Premiere Pro UXP Companion</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="../">
+        <svg width="24" height="24" viewBox="0 0 56 56" fill="none">
+          <rect width="56" height="56" rx="12" fill="#151923" stroke="#2B3345" stroke-width="2"/>
+          <path d="M13 13 H43 L45 23 H31 V17 H25 V23 H11 Z" fill="#F8FAFC"/>
+          <rect x="8" y="26" width="40" height="4" rx="2" fill="#F59E0B"/>
+          <path d="M13 33 H26 V44 H17 L13 39 Z" fill="#CBD5E1"/>
+          <path d="M30 33 H43 V39 L39 44 H30 Z" fill="#CBD5E1"/>
+        </svg>
+        <span>BoberCut</span>
+        <span class="brand-tag">BRIDGE SETUP</span>
+      </a>
+      <div class="nav-links">
+        <a href="../">Overview</a>
+        <a href="../demo/">Interactive Demo</a>
+        <a href="./" class="active">Install Bridge</a>
+        <a href="../support/">Support</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="section">
+    <div class="container" style="max-width:860px;">
+      <div class="eyebrow">Required Free Companion for Premiere Pro</div>
+      <h1 style="font-size:34px;">Install BoberCut Bridge (v1.0.0)</h1>
+      <p class="lead">
+        BoberCut uses Adobe's official UXP engine instead of unreliable keyboard macros.
+        Install the free companion <code>.ccx</code> bridge once &mdash; it works with both
+        <b>BoberCut Lite</b> and <b>BoberCut Pro</b>.
+      </p>
+
+      <div class="card" style="margin-bottom:28px;border-color:rgba(245,158,11,0.45);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;">
+        <div>
+          <div style="font-weight:700;font-size:15px;">bobercut-premiere-bridge.ccx</div>
+          <div style="font-size:12.5px;color:var(--muted);margin-top:2px;">Version 1.0.0 &middot; Adobe Premiere Pro 25.6+ (2026 &amp; 2027) &middot; Windows 10/11 &middot; Localhost only (<code>127.0.0.1:48321</code>)</div>
+        </div>
+        <a class="btn btn-primary" href="../downloads/bobercut-premiere-bridge.ccx" download>Download Bridge (.ccx)</a>
+      </div>
+
+      <div class="step-card">
+        <div class="step-idx">01</div>
+        <div>
+          <h3 style="margin:0 0 6px;">Double-Click the <code>.ccx</code> Package</h3>
+          <p style="margin:0;color:var(--muted);">
+            After downloading <code>bobercut-premiere-bridge.ccx</code>, double-click the file.
+            Adobe Creative Cloud Desktop will open and prompt you to install <b>BoberCut Bridge</b> into Premiere Pro.
+            Click <b>Install</b> and accept the local plugin prompt.
+          </p>
+        </div>
+      </div>
+
+      <div class="step-card">
+        <div class="step-idx">02</div>
+        <div>
+          <h3 style="margin:0 0 6px;">Open the Bridge Panel Inside Premiere Pro</h3>
+          <p style="margin:0;color:var(--muted);">
+            Launch (or restart) Adobe Premiere Pro and open <b>Window &rarr; Extensions &rarr; BoberCut Bridge</b>.
+            Dock the compact panel anywhere in your workspace (you can collapse it into a tab group so it stays out of the way).
+          </p>
+        </div>
+      </div>
+
+      <div class="step-card">
+        <div class="step-idx">03</div>
+        <div>
+          <h3 style="margin:0 0 6px;">Verify Connection in Stream Deck</h3>
+          <p style="margin:0;color:var(--muted);">
+            Click any BoberCut action in the Elgato Stream Deck app. The status banner at the top of the Property Inspector will turn green:
+            <code>BoberCut Bridge v1.0 (WS)</code>. Your dials and LCD keys are now live!
+          </p>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:26px;">
+        <h3 style="margin:0 0 10px;">Quick Troubleshooting</h3>
+        <ul style="margin:0;padding-left:18px;color:var(--muted);font-size:13.5px;display:flex;flex-direction:column;gap:8px;">
+          <li><b>Port 48321 Conflict:</b> Do not keep both <i>BoberCut Lite</i> and <i>BoberCut Pro</i> installed at the same time &mdash; uninstall Lite before upgrading to Pro.</li>
+          <li><b>Creative Cloud Error -4:</b> Close Premiere Pro completely, update Creative Cloud Desktop, and double-click the <code>.ccx</code> again (or load the unzipped folder via Adobe UXP Developer Tool).</li>
+          <li><b>Privacy &amp; Security:</b> BoberCut binds strictly to <code>127.0.0.1:48321</code> (and <code>[::1]:48321</code>) with origin validation. Zero telemetry, zero cloud servers, zero external network traffic.</li>
+        </ul>
+        <div style="margin-top:16px;">
+          <a class="btn" href="../support/">Open Full Support &amp; FAQ</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>BoberCut by <b>Dami.</b></span>
+      <div class="nav-links">
+        <a href="../">Overview</a>
+        <a href="../demo/">Demo</a>
+        <a href="../support/">Support</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>BoberCut Support &amp; FAQ — Bober Studio</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="../">
+        <svg width="24" height="24" viewBox="0 0 56 56" fill="none">
+          <rect width="56" height="56" rx="12" fill="#151923" stroke="#2B3345" stroke-width="2"/>
+          <path d="M13 13 H43 L45 23 H31 V17 H25 V23 H11 Z" fill="#F8FAFC"/>
+          <rect x="8" y="26" width="40" height="4" rx="2" fill="#F59E0B"/>
+          <path d="M13 33 H26 V44 H17 L13 39 Z" fill="#CBD5E1"/>
+          <path d="M30 33 H43 V39 L39 44 H30 Z" fill="#CBD5E1"/>
+        </svg>
+        <span>BoberCut</span>
+        <span class="brand-tag">SUPPORT</span>
+      </a>
+      <div class="nav-links">
+        <a href="../">Overview</a>
+        <a href="../demo/">Interactive Demo</a>
+        <a href="../install/">Install Bridge</a>
+        <a href="./" class="active">Support</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="section">
+    <div class="container" style="max-width:860px;">
+      <div class="eyebrow">Help &amp; Diagnostics</div>
+      <h1 style="font-size:34px;">BoberCut Support</h1>
+      <p class="lead">Answers to common setup questions, Premiere Pro 2027 Color Mode notes, and diagnostic steps.</p>
+
+      <div class="grid-2" style="margin-bottom:24px;">
+        <div class="card">
+          <h3>System Requirements</h3>
+          <p>Windows 10 / 11 (64-bit), Elgato Stream Deck software 6.5+, Stream Deck+ (recommended) or any Stream Deck keypad, and Adobe Premiere Pro 25.6+ (2026 / 2027).</p>
+        </div>
+        <div class="card">
+          <h3>Need the Bridge?</h3>
+          <p>Both BoberCut Lite and BoberCut Pro communicate with Premiere Pro via the free companion <code>bobercut-premiere-bridge.ccx</code> UXP panel.</p>
+          <div style="margin-top:12px;"><a class="btn btn-primary" href="../install/">Go to Bridge Installer</a></div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:14px;">
+        <h3>Why does my Stream Deck say "NO BRIDGE"?</h3>
+        <p>Premiere Pro only runs UXP panel scripts while the panel is loaded in your workspace. Open <b>Window &rarr; Extensions &rarr; BoberCut Bridge</b> inside Premiere Pro and make sure the status badge reads <b>Online</b>. Once docked in a workspace, Premiere automatically reloads it next time you launch.</p>
+      </div>
+
+      <div class="card" style="margin-bottom:14px;">
+        <h3>Does BoberCut support Premiere Pro 2027 Color Mode?</h3>
+        <p>Yes. BoberCut automatically detects both Premiere Pro 2027's new <b>Color Mode Effect</b> and classic <b>Lumetri Color</b> on the active clip. If no color effect is present yet, turning any Color dial automatically appends Lumetri Color so you can grade immediately.</p>
+      </div>
+
+      <div class="card" style="margin-bottom:14px;">
+        <h3>How does Press-and-Turn work on Stream Deck+?</h3>
+        <p>Push down on a rotary dial and keep holding while turning it left or right. BoberCut switches the encoder to its paired secondary parameter (such as Exposure &rarr; Contrast, Temperature &rarr; Tint, or Position X &rarr; Position Y) and automatically suppresses the push-reset action so you never accidentally reset a value.</p>
+      </div>
+
+      <div class="card">
+        <h3>Collecting Diagnostics for Bug Reports</h3>
+        <p>Inside Premiere Pro's <b>BoberCut Bridge</b> panel, click <b>Color</b>, <b>FX</b>, or <b>WS/Filters</b>, then click <b>Copy</b> to copy the diagnostic log. Include your Premiere Pro version and Windows version when reporting an issue on GitHub or via Elgato Marketplace support.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>BoberCut by <b>Bober Studio</b></span>
+      <div class="nav-links">
+        <a href="../">Overview</a>
+        <a href="../demo/">Demo</a>
+        <a href="../install/">Install Bridge</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
